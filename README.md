@@ -37,7 +37,7 @@ Install like any local plugin: drop this directory into your Noctalia plugins
 data directory (`$XDG_DATA_HOME/noctalia/plugins/`) or add it as a `path`
 plugin source for hot-reload development. Then enable the plugin under
 Settings → Plugins and add the **Niri Keyboard Layout** widget to your bar
-(`livid/niri-kbd:kbd`).
+(`lierdakil/noctalia-niri-kbd:kbd`).
 
 ## Settings
 
