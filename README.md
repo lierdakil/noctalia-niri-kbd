@@ -47,3 +47,10 @@ Settings → Plugins and add the **Niri Keyboard Layout** widget to your bar
 | `glyph` | glyph      | `keyboard` | Bar glyph shown next to the label.                                                                 |
 
 The full, unmapped layout name is always available in the widget's tooltip.
+
+## LLM usage disclosure
+
+The code in this repository was written with the assistance of an AI coding
+agent (a Zed agent running a Qwen4 model), from a human-written
+specification, and reviewed by a human. It has been syntax-checked but has
+no test suite — standard open-source caveats apply.
