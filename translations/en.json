@@ -1,0 +1,7 @@
+{
+	"settings.names.label": "Layout names",
+	"settings.names.description": "Replace exact layout names for display, e.g. \"English (US)\" -> \"En\". Layout names not listed here are shown unchanged.",
+	"settings.glyph.label": "Glyph",
+	"tooltip.waiting": "Waiting for niri\u2026",
+	"tooltip.no_niri": "No niri detected"
+}

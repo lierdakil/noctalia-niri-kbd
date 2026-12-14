@@ -1,0 +1,32 @@
+# Niri keyboard layout indicator — display-only bar widget.
+# Shows the active layout from niri's IPC event stream; layout names can be
+# shortened via the `names` setting (exact, whole-string replacement).
+
+id = "lierdakil/noctalia-niri-kbd"
+name = "Niri Keyboard Layout"
+version = "0.1.0"
+plugin_api = 54
+author = "livid"
+license = "MIT"
+icon = "keyboard"
+description = "Shows the current niri keyboard layout in the bar, driven by the compositor event stream."
+tags = ["niri", "keyboard"]
+
+[[widget]]
+id = "kbd"
+entry = "widget.luau"
+
+# Exact layout name -> display text, e.g. "English (US)" -> "En".
+# Layout names not listed here are shown unchanged.
+[[widget.setting]]
+key = "names"
+type = "string_map"
+label_key = "settings.names.label"
+description_key = "settings.names.description"
+default = {}
+
+[[widget.setting]]
+key = "glyph"
+type = "glyph"
+label_key = "settings.glyph.label"
+default = "keyboard"
